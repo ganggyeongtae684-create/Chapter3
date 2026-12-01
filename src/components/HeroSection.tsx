@@ -68,7 +68,7 @@ export function HeroSection({ soundEnabled, onToggleSound }: HeroSectionProps) {
           <div className="lg:col-span-6">
             <div className="relative h-full min-h-[340px] overflow-hidden rounded-xl border border-[#9333EA]/25 bg-[#141024]">
               <img
-                src="/assets/aistudio/_____2026-11-24_151622_2d2f32a9.png"
+                src={`${import.meta.env.BASE_URL}assets/aistudio/_____2026-11-24_151622_2d2f32a9.png`}
                 alt="붉은 연기 경보 구역 복도 어둠 속에서 눈동자만 빛나는 캣냅의 실루엣"
                 referrerPolicy="no-referrer"
                 draggable={false}

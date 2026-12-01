@@ -3,7 +3,10 @@ import { Flame, Eye } from 'lucide-react';
 import type { CursorHandMode } from './GrabPackCursor';
 import { soundEngine } from '../utils/soundEngine';
 
-const DELIGHT_HORROR_RAW_SRC = '/assets/aistudio/images_8612ef26.jpeg';
+const BASE = import.meta.env.BASE_URL;
+const DELIGHT_HORROR_RAW_SRC = `${BASE}assets/aistudio/images_8612ef26.jpeg`;
+const DELIGHT_POSTER_SRC = `${BASE}assets/aistudio/hB9p930cuej18CQarvlsBnlYx1in2ixPaRqTi3xP7ieYddIpDCaLX7e0saijnxnFeh1IUT121ds9MvTGRt5p6w_a2bdf47d.webp`;
+const CATNAP_IMG_SRC = `${BASE}assets/aistudio/R1liyJbmS2BA3Um9TBC0kcH8fC9u8ZYKr2OgNXt6UABasLTzFeEYsDCNSf824if7pbhEMF6SNc819yPvVdnwkA_49140921.webp`;
 
 interface ThreatsSectionProps {
   onCursorModeChange: (mode: CursorHandMode) => void;
@@ -203,7 +206,7 @@ export function ThreatsSection({ onCursorModeChange }: ThreatsSectionProps) {
                 <div className="relative h-full w-fit mx-auto flex items-end justify-center">
                   {/* Pitch-black Blurred Silhouette barely visible in darkness */}
                   <img
-                    src="/assets/aistudio/R1liyJbmS2BA3Um9TBC0kcH8fC9u8ZYKr2OgNXt6UABasLTzFeEYsDCNSf824if7pbhEMF6SNc819yPvVdnwkA_49140921.webp"
+                    src={CATNAP_IMG_SRC}
                     alt="짙은 어둠과 붉은 연기 속에 눈동자만 희미하게 빛나는 캣냅 실루엣"
                     referrerPolicy="no-referrer"
                     draggable={false}
@@ -212,7 +215,7 @@ export function ThreatsSection({ onCursorModeChange }: ThreatsSectionProps) {
 
                   {/* Faintly Glowing Blurred White Ring Pupils Piercing the Darkness */}
                   <img
-                    src="/assets/aistudio/R1liyJbmS2BA3Um9TBC0kcH8fC9u8ZYKr2OgNXt6UABasLTzFeEYsDCNSf824if7pbhEMF6SNc819yPvVdnwkA_49140921.webp"
+                    src={CATNAP_IMG_SRC}
                     alt=""
                     aria-hidden="true"
                     referrerPolicy="no-referrer"
@@ -259,7 +262,7 @@ export function ThreatsSection({ onCursorModeChange }: ThreatsSectionProps) {
                 }}
               >
                 <img
-                  src="/assets/aistudio/R1liyJbmS2BA3Um9TBC0kcH8fC9u8ZYKr2OgNXt6UABasLTzFeEYsDCNSf824if7pbhEMF6SNc819yPvVdnwkA_49140921.webp"
+                  src={CATNAP_IMG_SRC}
                   alt=""
                   referrerPolicy="no-referrer"
                   draggable={false}
@@ -348,7 +351,7 @@ export function ThreatsSection({ onCursorModeChange }: ThreatsSectionProps) {
                   </p>
                   <div className="relative flex-1 w-full flex items-end justify-center overflow-hidden pt-2">
                     <img
-                      src="/assets/aistudio/hB9p930cuej18CQarvlsBnlYx1in2ixPaRqTi3xP7ieYddIpDCaLX7e0saijnxnFeh1IUT121ds9MvTGRt5p6w_a2bdf47d.webp"
+                      src={DELIGHT_POSTER_SRC}
                       alt="온화하고 단정한 보육원 선생님 포스터로 위장한 미스 딜라이트"
                       referrerPolicy="no-referrer"
                       draggable={false}
