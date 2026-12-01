@@ -1,0 +1,6 @@
+{
+  "name": "Poppy Playtime: Chapter 3 - Deep Sleep",
+  "description": "비공식 팬 메이드 프로모션 웹사이트 — 붉은 연기 속에 숨겨진 버려진 보육원 Playcare의 끔찍한 진실을 마주하라.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
