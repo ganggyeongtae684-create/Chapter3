@@ -215,6 +215,9 @@ export function MediaFooterSection() {
               위 웹페이지는 &apos;Google Gemini&apos; 와 &apos;Google AI Studio&apos;의 도움으로
               생성되었습니다.
             </p>
+            <p className="mt-0.5 text-xs leading-relaxed text-[#F3E8FF]/50">
+              Google Gemini(기획 구체화 및 기획안 생성) Google AI Studio(웹페이지 생성)
+            </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-6 text-xs text-[#F3E8FF]/65">
