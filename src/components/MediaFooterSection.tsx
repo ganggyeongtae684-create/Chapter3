@@ -211,6 +211,10 @@ export function MediaFooterSection() {
               본 웹사이트는 교양 과제 콘셉트 기획을 바탕으로 제작된 비공식 팬 메이드 프로모션
               사이트입니다. 원작 게임 및 캐릭터 저작권은 Mob Entertainment에 있습니다.
             </p>
+            <p className="mt-1 text-xs leading-relaxed text-[#F3E8FF]/50">
+              위 웹페이지는 &apos;Google Gemini&apos; 와 &apos;Google AI Studio&apos;의 도움으로
+              생성되었습니다.
+            </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-6 text-xs text-[#F3E8FF]/65">
